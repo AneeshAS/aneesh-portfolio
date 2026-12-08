@@ -47,6 +47,8 @@
           <button type="button" data-filter="all" aria-pressed="true">All work</button>
           <button type="button" data-filter="cloud" aria-pressed="false">Cloud</button>
           <button type="button" data-filter="ai" aria-pressed="false">AI &amp; ML</button>
+          <button type="button" data-filter="payments" aria-pressed="false">Payments</button>
+          <button type="button" data-filter="telecom" aria-pressed="false">Telecom</button>
         </div>
       </div>
       <div class="project-grid">
@@ -94,6 +96,32 @@
           <details><summary>Project details</summary>
             <p>Used OCI workload metrics to inform scaling decisions and match infrastructure capacity to demand.</p>
             <a href="https://docs.oracle.com/en/applications/peoplesoft/cloud-manager/tutorial-specify-cloud-manager-settings/">Cloud Manager settings <span aria-hidden="true">↗</span></a>
+          </details>
+        </article>
+        <article class="project" data-topic="payments">
+          <div class="project-content">
+            <p class="project-kicker"><span class="project-icon" aria-hidden="true">↔</span> Payments</p>
+            <h3>PayPal card settlement</h3>
+            <p>Worked on PayPal’s nightly credit card settlement and reconciliation at Altimetrik. Multithreading improvements made settlement processing 20% faster.</p>
+            <ul class="tags" aria-label="Technologies and platform"><li>C and C++</li><li>Linux</li><li>GoogleTest</li></ul>
+          </div>
+          <details><summary>Project details</summary>
+            <p><strong>Senior Software Engineer · Altimetrik · Client: eBay–PayPal · 2012–2014</strong></p>
+            <p>The settlement batch grouped the previous day’s card transactions and sent them to payment processors. I integrated incoming chargeback files with the exception management system and built a reprocessor so files that failed could be retried.</p>
+            <p>I added unit tests with GoogleTest, investigated production issues, and served as the settlement team’s point of contact for Fortify static analysis findings.</p>
+          </details>
+        </article>
+        <article class="project" data-topic="telecom">
+          <div class="project-content">
+            <p class="project-kicker"><span class="project-icon" aria-hidden="true">✦</span> Telecom</p>
+            <h3>Alcatel-Lucent OmniPCX Office</h3>
+            <p>Developed telephony components for a business phone system serving small and midsize companies, including softphone and PBX integrations.</p>
+            <ul class="tags" aria-label="Technologies and platform"><li>C and C++</li><li>Microsoft TAPI</li><li>CSTA</li></ul>
+          </div>
+          <details><summary>Project details</summary>
+            <p><strong>Software Engineer · Alcatel-Lucent · 2007–2010</strong></p>
+            <p>I contributed to the telephony service provider for Microsoft TAPI and to the PIMphony softphone, which integrated with the PBX through web services and the CSTA protocol.</p>
+            <p>I also helped implement the tool used to load software onto OmniPCX Office and maintained softphone, telephony, and management components.</p>
           </details>
         </article>
       </div>
